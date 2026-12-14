@@ -1,5 +1,5 @@
-def can_approve_leave(leave_request  , parents_id,student_name)-> bool:
-    if leave_request == True and parents_id == True and student_name == True:
+def can_approve_leave(leave_request: bool, parents_id: bool, student_name: bool) -> bool:
+    return bool(leave_request and parents_id and student_name)
         return True
     else:
         return False
