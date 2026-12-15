@@ -1,4 +1,4 @@
-#School Dismissal App
+# School Dismissal App
 
 *brief explanation* 
   This app is for schools with speakers; each student's name is called out, and those with no official way for parents to pick up their children mid-    school day.
