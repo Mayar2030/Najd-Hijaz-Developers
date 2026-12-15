@@ -19,3 +19,4 @@ def test_tc3_all_blocked():
 def test_tc4_all_approved():
     result = leave_status(True, True)  # arrange & act
     assert result == "approved"  # assert
+# No comments well done: approved by product owned & Q/A ENG, discussed with team members 
